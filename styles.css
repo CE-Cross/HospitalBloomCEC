@@ -8,16 +8,18 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
-    background-color: #f0f8ff;
+    background: radial-gradient(circle, #ece9e9, #ffff, #ece9e9, #ffff, #ece9e9);
     color: #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 /* Encabezado y Navegación */
 header {
-    background-color: #007bff;
+    background: linear-gradient(#042f5c, #054487);
     color: white;
     padding: 1rem 0;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
 .container {
@@ -46,16 +48,44 @@ nav ul li a {
     text-decoration: none;
     font-weight: bold;
     font-size: 1.1rem;
+    transition: 0.5s;
 }
 
 nav ul li a:hover {
-    text-decoration: underline;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    background-color: #007bff;
+    padding: 0.5rem 1.5rem 2rem;
+    transition: 0.5s;
 }
 
 /* Contenido Principal */
 main {
     padding: 2rem 0;
     min-height: 400px;
+}
+
+.title {
+    margin: 2.5rem 0;
+}
+
+.title h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 800;
+    font-size: 55px;
+    transition: 0.5s;
+}
+
+.title h1:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+.decoration-bar {
+    background-color: #007bff;
+    height: 50px;
+    width: 100%;
+    padding: 0 1rem;
 }
 
 section {
@@ -80,6 +110,9 @@ footer {
     background-color: #333;
     color: white;
     margin-top: auto;
+    width: 100%;
+    position: fixed;
+    bottom: 0cm;
 }
 
 /* Estilos específicos para tarjetas de doctores */
