@@ -110,8 +110,9 @@ footer {
     background-color: #333;
     color: white;
     margin-top: auto;
-    display: flex;
-    bottom: 1cm;
+    width: 100%;
+    position: fixed;
+    bottom: 0cm;
 }
 
 /* Estilos específicos para tarjetas de doctores */
