@@ -2,7 +2,9 @@
 document.addEventListener('DOMContentLoaded', () => {
     const headerHTML = `
         <div class="container">
-            <h1>Hospital de Niños Benjamín Bloom</h1>
+            <div class="title">
+                <h1>Hospital de Niños Benjamín Bloom</h1>
+            </div>
             <nav>
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
